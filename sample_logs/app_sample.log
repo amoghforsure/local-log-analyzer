@@ -1,0 +1,7 @@
+2026-12-26 09:00:00 INFO Application started
+2026-12-26 09:01:00 INFO Configuration loaded
+2026-12-26 09:02:00 WARNING Response delayed
+2026-12-26 09:03:00 ERROR Database timeout
+2026-12-26 09:04:00 INFO Retry successful
+2026-12-26 09:05:00 ERROR File not found
+2026-12-26 09:06:00 INFO Application stopped
